@@ -1,0 +1,120 @@
+{
+  "format_version": 1,
+  "chunk_size_bytes": 536870912,
+  "archives": [
+    {
+      "archive_name": "Random_SPI.zip",
+      "description": "Original temporally encoded illumination patterns (without the 0-degree, 0-phase fringe modulation).",
+      "original_bytes": 4445558701,
+      "sha256": "622e7cd95880c7ff8205f25b098f264aa7ae3757fd05ec193e1af0e93e779a3b",
+      "png_count": 16384,
+      "zip_top_level_directories": [
+        "Proposed_i12"
+      ],
+      "parts": [
+        {
+          "path": "Random_SPI/Random_SPI.zip.part001",
+          "bytes": 536870912,
+          "sha256": "afedcd51774066f042faa4d418debb9ea79c2665ee7bac66ebe603e0e048d916"
+        },
+        {
+          "path": "Random_SPI/Random_SPI.zip.part002",
+          "bytes": 536870912,
+          "sha256": "03939476645acaa387198d257acf39e8d1a024cd2b3836184e7d602091a601f5"
+        },
+        {
+          "path": "Random_SPI/Random_SPI.zip.part003",
+          "bytes": 536870912,
+          "sha256": "1353bb45ab8692067bbe7579602be9b47f2bbe6dc1cbbedab83edf16f9be6042"
+        },
+        {
+          "path": "Random_SPI/Random_SPI.zip.part004",
+          "bytes": 536870912,
+          "sha256": "12b3a04ac1f82a01ac25111994306c31b76bedfda37c36a72790054c0f1f45a2"
+        },
+        {
+          "path": "Random_SPI/Random_SPI.zip.part005",
+          "bytes": 536870912,
+          "sha256": "84596dc01ea15f2b288d95f16b648fbdb481992761f32f3c10098a78eae4b22f"
+        },
+        {
+          "path": "Random_SPI/Random_SPI.zip.part006",
+          "bytes": 536870912,
+          "sha256": "a745ea5fe116cd3757ef944b1dc080b00342c20d465732431024b24ce8c31a91"
+        },
+        {
+          "path": "Random_SPI/Random_SPI.zip.part007",
+          "bytes": 536870912,
+          "sha256": "b1605003aebd633fcc3f08a6c546d87a54bc383288c62dd2f3990a66dbf270a4"
+        },
+        {
+          "path": "Random_SPI/Random_SPI.zip.part008",
+          "bytes": 536870912,
+          "sha256": "2335debc69b2c0398d933b54ed7704ec75a352a761991083b1e938eb762877be"
+        },
+        {
+          "path": "Random_SPI/Random_SPI.zip.part009",
+          "bytes": 150591405,
+          "sha256": "a16e337153b6520d1c5e6a0f6cf58ca44298152b41f31736d4e7c5b3239bcd60"
+        }
+      ]
+    },
+    {
+      "archive_name": "0deg_0pi.zip",
+      "description": "Illumination patterns for the 0-degree orientation and 0 phase structured-illumination setting.",
+      "original_bytes": 4388668148,
+      "sha256": "4b5e5a48cfbefed7c7f91a86ee4fbacbea4239acaaacd9853959b06b84430a7e",
+      "png_count": 16384,
+      "zip_top_level_directories": [
+        "0_0_i12_0375"
+      ],
+      "parts": [
+        {
+          "path": "0deg_0pi/0deg_0pi.zip.part001",
+          "bytes": 536870912,
+          "sha256": "302ce9cb232ccf574aab20f44c3e3ce90e92e7877c67f0f16a04caf7e295f32a"
+        },
+        {
+          "path": "0deg_0pi/0deg_0pi.zip.part002",
+          "bytes": 536870912,
+          "sha256": "75c00e9a0a710632cf0e0725118aa8fe3ce93a7e82d558cfbd77f30b8052e796"
+        },
+        {
+          "path": "0deg_0pi/0deg_0pi.zip.part003",
+          "bytes": 536870912,
+          "sha256": "d124e92c07cc56a187a0bf0dd5c26740a80ac8c7729ee09201e8924ea029c7a2"
+        },
+        {
+          "path": "0deg_0pi/0deg_0pi.zip.part004",
+          "bytes": 536870912,
+          "sha256": "66b9a9850e99c9604160e9d73a21099ba8e9e609b27a1a71073ce332c57e0bed"
+        },
+        {
+          "path": "0deg_0pi/0deg_0pi.zip.part005",
+          "bytes": 536870912,
+          "sha256": "30308c2803f4e82167663765ecdeeec3bc49bc045e27660af55786eeae488fdb"
+        },
+        {
+          "path": "0deg_0pi/0deg_0pi.zip.part006",
+          "bytes": 536870912,
+          "sha256": "74b1a19c5b677aea14774aea3378ee1a3cbe8309a7d4f710162c6ee8944a5828"
+        },
+        {
+          "path": "0deg_0pi/0deg_0pi.zip.part007",
+          "bytes": 536870912,
+          "sha256": "b016a50c1dfcdef063c832641d06920c9a7b1ecd343afa4b28a29225f02b93b8"
+        },
+        {
+          "path": "0deg_0pi/0deg_0pi.zip.part008",
+          "bytes": 536870912,
+          "sha256": "f0bad649553b4ca8c6dff897fc2c0f6121faab0954f7da8a4c88fd47758ce265"
+        },
+        {
+          "path": "0deg_0pi/0deg_0pi.zip.part009",
+          "bytes": 93700852,
+          "sha256": "69ddbbd2facb5cdebc96084bd739ad35e82d3b47182797fd00392901c3bf504a"
+        }
+      ]
+    }
+  ]
+}
